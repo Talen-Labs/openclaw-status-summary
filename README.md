@@ -199,3 +199,14 @@ Windows 通常使用 `Task Scheduler`，让它执行：
 飞书日期字段要求 Unix 时间戳。同步脚本已经处理了这个转换。
 
 真实配置放在 `.feishu_sync.env`
+
+---
+
+### About the Author · Talen-Labs (工具怪 Talen)
+
+Built & maintained by **Talen (工具怪 Talen)** — practical AI tools, coding-agent skills, and business automation systems.
+
+- **Website & Services（官网与服务）**: https://jjr.youbanghulian.com.cn/
+- **LiveRadar（直播雷达）**: https://jjr.youbanghulian.com.cn/liveradar/
+- **AI Podcast（工具怪播客）**: https://jjr.youbanghulian.com.cn/podcast/
+- **Douyin（抖音）**: 搜索「工具怪 Talen」
